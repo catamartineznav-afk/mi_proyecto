@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'cl.logitrack.inventario'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "cl.logitrack.inventario"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    // Permite ejecutar las pruebas unitarias locales (JVM) desde Android Studio.
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+
+    // Conector JDBC MySQL (persistencia, RF-01). Con fines academicos se usa
+    // conexion directa desde la app en hilos en segundo plano.
+    implementation 'com.mysql:mysql-connector-j:8.4.0'
+
+    // Pruebas unitarias locales (RF-03), se ejecutan en la JVM con ./gradlew test
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.3'
+}
+
+// Habilita JUnit 5 (Jupiter) para las pruebas unitarias locales.
+tasks.withType(Test).configureEach {
+    useJUnitPlatform()
+}
