@@ -1,0 +1,4 @@
+// Archivo de construccion raiz. Declara los plugins que usan los submodulos.
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

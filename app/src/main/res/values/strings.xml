@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">LogiTrack Inventario</string>
+
+    <!-- Login -->
+    <string name="login_titulo">LogiTrack Solutions</string>
+    <string name="login_subtitulo">Gestion de inventario — Etapa 1</string>
+    <string name="login_usuario">Usuario</string>
+    <string name="login_password">Contrasena</string>
+    <string name="login_ingresar">Ingresar</string>
+
+    <!-- Menu -->
+    <string name="menu_bienvenida">Hola, %1$s (%2$s)</string>
+    <string name="menu_productos">Productos y existencias</string>
+    <string name="menu_ubicaciones">Ubicaciones</string>
+    <string name="menu_usuarios">Usuarios y accesos</string>
+    <string name="menu_salir">Cerrar sesion</string>
+
+    <!-- Productos -->
+    <string name="producto_titulo">Productos</string>
+    <string name="producto_nuevo">Nuevo producto</string>
+    <string name="producto_detalle">SKU %1$s · %2$s · stock min. %3$d</string>
+    <string name="producto_sku">SKU (ej: PROD-001)</string>
+    <string name="producto_nombre">Nombre</string>
+    <string name="producto_descripcion">Descripcion</string>
+    <string name="producto_unidad">Unidad de medida</string>
+    <string name="producto_stock_minimo">Stock minimo</string>
+    <string name="producto_guardar">Guardar producto</string>
+
+    <!-- Ubicaciones -->
+    <string name="ubicacion_titulo">Ubicaciones</string>
+    <string name="ubicacion_detalle">Zona %1$s · capacidad %2$d</string>
+    <string name="ubicacion_codigo">Codigo (ej: A-01-01)</string>
+    <string name="ubicacion_zona">Zona</string>
+    <string name="ubicacion_capacidad">Capacidad</string>
+    <string name="ubicacion_agregar">Agregar ubicacion</string>
+
+    <!-- Usuarios -->
+    <string name="usuario_titulo">Usuarios</string>
+    <string name="usuario_detalle">%1$s · %2$s</string>
+    <string name="usuario_nombre">Nombre completo</string>
+    <string name="usuario_username">Nombre de usuario</string>
+    <string name="usuario_password">Contrasena</string>
+    <string name="usuario_rol">Rol</string>
+    <string name="usuario_agregar">Agregar usuario</string>
+
+    <!-- Mensajes -->
+    <string name="msg_guardado">Registro guardado</string>
+    <string name="msg_error_guardar">Ocurrio un error al guardar</string>
+</resources>
