@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.apk
+*.iml
+.idea/
+
+# Logs y temporales
+*.log

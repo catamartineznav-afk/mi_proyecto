@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'cl.logitrack.android'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "cl.logitrack.android"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Lógica de negocio compartida (módulo logitrack-core).
+    // En el proyecto entregado se incluye como .jar en app/libs/ o como
+    // módulo Gradle; expone los servicios RF-01 / RF-02 ya probados.
+    implementation files('libs/logitrack-core-1.0.0.jar')
+
+    // Conector MySQL (acceso desde hilo en segundo plano).
+    implementation 'com.mysql:mysql-connector-j:8.4.0'
+}
